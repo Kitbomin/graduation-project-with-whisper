@@ -1,0 +1,29 @@
+### --- 공통 및 IDE 관련 --- ###
+.idea/
+.vscode/
+*.swp
+*.log
+.DS_Store
+Thumbs.db
+
+### --- AI Server (Python / FastAPI) --- ###
+ai-server/venv/
+ai-server/.venv/
+ai-server/env/
+ai-server/api/__pycache__/
+ai-server/service/__pycache__/
+ai-server/__pycache__/
+**/__pycache__/
+ai-server/*.pyc
+ai-server/.env
+ai-server/.pytest_cache/
+
+### --- Backend (Java / Gradle / Spring Boot) --- ###
+backend/.gradle/
+backend/build/
+backend/out/
+backend/bin/
+backend/*.class
+backend/*.jar
+backend/*.war
+backend/local.properties
